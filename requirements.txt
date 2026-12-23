@@ -1,0 +1,6 @@
+torch
+torchaudio
+numpy
+pyannote.audio>=4.0
+silero-vad
+transformers
